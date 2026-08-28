@@ -1,23 +1,35 @@
-# Dossier d’architecture — homelab de défense (OPNsense)
+# Homelab de défense — vue recruteur
 
-Atelier **privé**. Destinataires : opérateur + revue Grok. Pas une vitrine marketing, pas le journal de bord à 44 fiches.
+**Ludovic Suy-Denis** — Administrateur d’infrastructures sécurisées.
 
-## Ce que c’est
+Ceci n’est **pas** le journal de bord (44 fiches, captures, incidents).
+Ceci est la vue montrable : ce qui a été construit, pourquoi, jusqu’où.
 
-Un **dossier d’architecture technique (DAT)** de lab personnel, calé sur les thématiques que l’ANSSI liste pour un dossier d’architecture sécurisée de SI (contexte, cloisonnement, administration, nomadisme, interconnexions, chiffrement, MCS, supervision, continuité).
+## En une phrase
 
-Références (lecture, pas une certification) :
+SI personnel derrière OPNsense : zones séparées, déni par défaut, **aucun port métier ouvert sur le WAN**, publication web par tunnel sortant + WAF, admin distant par VPN self-hosted, bastion chiffré et sauvegardé, SIEM sur les logs pare-feu + agent poste.
 
-- ANSSI, *Guide d’hygiène informatique* (42 mesures, v2, 2017)
-- ANSSI, *Les essentiels — Architecture sécurisée de SI* (thématiques d’un DAT)
-- ANSSI-PA-022, *Recommandations pour sécuriser l’administration des SI*
+## État
 
-Ce dépôt **n’est pas** homologué ANSSI, pas un audit, pas une PSSI d’organisme. C’est un lab documenté *comme* on documente un petit SI : enjeux, choix, couverture, trous.
+| Couche | État |
+|--------|------|
+| Pare-feu / cloisonnement / IDS passif | Opérationnel |
+| Publication web (tunnel + WAF) | Opérationnel |
+| VPN admin sur le pare-feu | Opérationnel |
+| SSH clés + anti brute-force | Opérationnel |
+| Chiffrement + backups testés | Opérationnel |
+| SIEM + syslog pare-feu + agent | Opérationnel — dette : logs applicatifs |
 
-## Sommaire
+Maturité socle ~90 %. Une personne. Hardware mini-PC, pas un datacenter.
 
-Voir [docs/00-index.md](docs/00-index.md).
+## Ce que ce dépôt contient
 
-## Ce qui reste hors de ce dossier
+Dossier d’architecture (`docs/01` à `docs/11`) : enjeux, cloisonnement, admin, nomadisme, exposition, chiffrement, supervision, MCS, couverture hygiène ANSSI (auto-évaluation, **pas** une homologation).
 
-Plans d’adressage exacts, captures console, incidents, scripts, identifiants, versions figées exploitables, schémas annotés. Source opérateur uniquement.
+## Ce que ce dépôt ne contient pas
+
+Adresses, ports d’admin, peers VPN, captures console, scripts, incidents nominatifs.
+
+## Limites à dire en entretien
+
+Pas de station d’admin dédiée. IDS encore en détection. Pas de SLA. Pas un SOC.
