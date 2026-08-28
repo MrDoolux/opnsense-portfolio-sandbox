@@ -1,15 +1,15 @@
 # Rentrer chez soi sans ouvrir le bureau à distance
 
-Le besoin est simple : tu n’es pas à la maison, tu veux joindre une machine ou un dossier.
+Tu n’es pas à la maison. Tu veux une machine, un dossier, un écran d’admin.
 
-La mauvaise solution, celle qu’on voit partout : ouvrir le bureau à distance sur Internet. Ça marche. Ça se fait scanner en quelques minutes.
+Ouvrir le bureau à distance sur Internet règle ça en cinq minutes. Ça se fait aussi scanner. La machine n’est plus « chez toi » : elle est dans la rue, avec un numéro de porte connu.
 
-La bonne solution, pour un petit réseau : un tunnel que **toi** tu termines sur le pare-feu. Les machines à l’intérieur ne sont pas posées sur la rue.
+L’autre voie : un tunnel. Dehors tu n’ouvres pas le bureau. Tu ouvres un passage que toi tu termines sur le pare-feu. Une fois le passage monté, tu vois ce que tu as décidé de voir. Pas tout le réseau à plat par habitude.
 
-Il existe des services tout faits qui font ça en dix minutes. Pratique. Le prix caché : un tiers connaît tes machines, qui est allumé, qui se parle.
+Des produits font ce tunnel pour toi. Tu installes un logiciel, tu crées un compte, tes appareils se trouvent. C’est rapide. Quelqu’un d’autre tient le carnet : qui est allumé, qui parle à qui.
 
-Chez moi le tunnel arrive sur le pare-feu que je tiens. Plus long à poser. Plus à moi.
+Chez moi le tunnel s’arrête sur le pare-feu que je tiens. Plus long à poser. Testé depuis un téléphone sur le réseau mobile. Les clés restent ici.
 
-Ce n’est pas « mieux » dans l’absolu. C’est un choix : simplicité d’un produit, ou responsabilité d’un SI.
+Ce n’est pas une guerre de produits. C’est un métier : est-ce que je veux un compte, ou est-ce que je veux un périmètre que je signe.
 
-**Ce que je ne publie pas :** comment copier la conf, les noms des appareils, les ports.
+Je ne publie pas la configuration, ni la liste des appareils.

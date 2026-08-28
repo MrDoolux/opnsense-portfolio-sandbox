@@ -1,11 +1,11 @@
-# Pourquoi la box de l’opérateur ne suffit pas
+# La box de l’opérateur n’est pas un pare-feu
 
-La box sert à avoir Internet. Elle fait du partage d’adresse. Elle n’écrit pas une politique.
+La box donne Internet. Elle partage une adresse. Elle n’écrit pas qui a le droit de parler à qui.
 
-Un pare-feu, c’est autre chose : tu décides qui parle à qui. Par défaut, personne. Ensuite tu ouvres ce qui sert. Tu sépares la maison, les invités, les machines de service.
+Un pare-feu, c’est une politique. Par défaut personne. Ensuite tu ouvres ce qui sert. Tu sépares ce qui se touche : les postes, les invités, les machines qui exposent un service, Internet.
 
-Chez moi cette séparation existe. La rue (Internet) n’a pas de porte métier ouverte : pas de site, pas de bureau à distance, pas d’admin posés sur l’adresse publique.
+Chez moi cette séparation existe. Sur l’adresse publique il n’y a pas de porte « métier » : pas le site, pas le bureau à distance, pas l’admin. Ça n’empêche pas d’avoir un site ou de rentrer de dehors. Ça empêche qu’un scan trouve ces portes en premier.
 
-Ça n’empêche pas d’avoir un site ou un accès de dehors. Ça empêche que la première chose qu’un scan trouve, ce soit toi.
+Un détecteur regarde le trafic. Il signale. Il ne coupe pas encore à la première alerte. Couper trop tôt, c’est s’habituer à éteindre la détection. L’ordre est écrit : voir, puis décider.
 
-**Ce que je ne publie pas :** la liste des règles, les noms des zones internes.
+Je ne publie pas les règles une par une, ni les noms internes des réseaux.
