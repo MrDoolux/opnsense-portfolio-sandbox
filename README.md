@@ -1,35 +1,28 @@
-# Homelab de défense — vue recruteur
+# Ce dépôt
 
-**Ludovic Suy-Denis** — Administrateur d’infrastructures sécurisées.
+C’est le Git **montrable** du lab OPNsense.
 
-Ceci n’est **pas** le journal de bord (44 fiches, captures, incidents).
-Ceci est la vue montrable : ce qui a été construit, pourquoi, jusqu’où.
+Pas le journal de bord (les 44 fiches restent privées).
+Pas un mode d’emploi pour recopier la maison.
 
-## En une phrase
+Huit sujets. Un sujet = un texte que tu peux coller plus tard sur LinkedIn ou sur horus-ais.com.
 
-SI personnel derrière OPNsense : zones séparées, déni par défaut, **aucun port métier ouvert sur le WAN**, publication web par tunnel sortant + WAF, admin distant par VPN self-hosted, bastion chiffré et sauvegardé, SIEM sur les logs pare-feu + agent poste.
+## Les 8 sujets
 
-## État
+1. [Rentrer chez soi sans ouvrir le bureau à distance](sujets/01-acces-distant.md)
+2. [Pourquoi la box de l’opérateur ne suffit pas](sujets/02-la-box-n-est-pas-un-pare-feu.md)
+3. [Mettre un site en ligne sans ouvrir le port web](sujets/03-site-sans-ouvrir-le-port.md)
+4. [Ne pas mélanger l’admin et les services](sujets/04-admin-et-services.md)
+5. [Si quelqu’un part avec le disque](sujets/05-si-on-vole-le-disque.md)
+6. [Savoir qui tape à la porte](sujets/06-voir-qui-tape.md)
+7. [Un service cloud ou les clés chez soi](sujets/07-cloud-ou-cles-chez-soi.md)
+8. [Ce que je pose chez quelqu’un](sujets/08-ce-que-je-pose-chez-toi.md)
 
-| Couche | État |
-|--------|------|
-| Pare-feu / cloisonnement / IDS passif | Opérationnel |
-| Publication web (tunnel + WAF) | Opérationnel |
-| VPN admin sur le pare-feu | Opérationnel |
-| SSH clés + anti brute-force | Opérationnel |
-| Chiffrement + backups testés | Opérationnel |
-| SIEM + syslog pare-feu + agent | Opérationnel — dette : logs applicatifs |
+## Ce qui n’est pas ici
 
-Maturité socle ~90 %. Une personne. Hardware mini-PC, pas un datacenter.
+Adresses, mots de passe, captures d’écran console, recettes d’installation pas à pas.
 
-## Ce que ce dépôt contient
+## Compte
 
-Dossier d’architecture (`docs/01` à `docs/11`) : enjeux, cloisonnement, admin, nomadisme, exposition, chiffrement, supervision, MCS, couverture hygiène ANSSI (auto-évaluation, **pas** une homologation).
-
-## Ce que ce dépôt ne contient pas
-
-Adresses, ports d’admin, peers VPN, captures console, scripts, incidents nominatifs.
-
-## Limites à dire en entretien
-
-Pas de station d’admin dédiée. IDS encore en détection. Pas de SLA. Pas un SOC.
+Dépôt privé sur MrDoolux. On le passera public le jour où tu auras relu.
+Le compte Lu-Suy reste fermé tant que tu n’as pas décidé autrement.
