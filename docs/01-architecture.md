@@ -1,42 +1,28 @@
-# Architecture — vue portfolio
+# Architecture — vue d'ensemble
 
-Homelab de défense derrière un pare-feu OPNsense.
-Ce texte décrit des **principes**, pas le plan d'adressage du lab.
+Homelab de défense derrière OPNsense. L'objectif n'est pas le confort (« tous mes services partout »). C'est une défense en profondeur à échelle personnelle, documentée comme on documenterait un petit socle d'entreprise.
 
 ## Intention
 
-Pas un réseau « confort ». Une défense en profondeur à échelle personnelle :
+- **Prévenir** : rien n'entre par défaut. Chaque flux a une raison écrite.
+- **Détecter** : le pare-feu voit le réseau ; un SIEM relie les journaux.
+- **Protéger les données** : disque chiffré, sauvegarde testée, pas seulement « ça tourne ».
+- **Contrôler l'accès** : clés, pas de mot de passe SSH, administration séparée des services.
+- **Publier peu** : un site peut être en HTTPS sans qu'un port soit ouvert sur la box FAI.
 
-- prévention : default-deny, zones séparées, surface WAN minimale
-- détection : IDS sur le pare-feu + corrélation de logs
-- données : chiffrement au repos, sauvegardes restaurées au moins une fois
-- accès : clés, pas de mot de passe SSH, anti brute-force
-- exposition web : pas de déclenchement de port sur la box FAI
-
-## Zones (logique)
+## Quatre zones logiques
 
 | Zone | Rôle |
 |------|------|
-| WAN | Unique sortie Internet, derrière le FAI |
-| LAN | Postes de confiance |
-| Zone services | Machines qui hébergent WAF / tunnel / sites |
-| Zone management | Administration et supervision — pas mêlée aux services |
-| Zone lab isolée | Expérimentations, découplée |
+| WAN | Unique face à Internet, derrière le FAI |
+| LAN | Postes de confiance (travail, admin) |
+| Services | Machines qui servent le web / le tunnel |
+| Lab isolé | Tests, futurs essais — blast radius limité |
 
-Le détail d'adressage, les hostname et le schéma annoté restent dans la source privée.
+Sur la machine qui héberge les services, le plan *application* et le plan *administration* ne se mélangent pas : ce n'est pas la même porte. Le détail d'adressage reste privé.
 
-## Couches
+## Couches retenues (sans la recette)
 
-| Couche | Choix retenu (principe) |
-|--------|-------------------------|
-| Périmètre | OPNsense, règles explicites, pas la box FAI comme routeur unique |
-| Détection réseau | IDS passif sur le pare-feu |
-| Applications web | WAF / reverse-proxy |
-| Publication HTTPS | Tunnel sortant, pas d'ouverture inbound |
-| Accès distant admin | VPN self-hosted sur le pare-feu |
-| Endpoint / corrélation | SIEM all-in-one + agent poste d'admin |
-| Disque | Chiffrement système + volume de sauvegarde chiffré |
+Pare-feu OPNsense → IDS passif → WAF devant les sites → publication par tunnel sortant → VPN self-hosted pour l'admin distant → SSH durci → chiffrement + sauvegardes → SIEM pour relier les logs.
 
-## Ce que cette page ne donne pas
-
-Ni les interfaces nommées telles qu'en prod, ni les versions figées des paquets, ni une recette d'install. Voir `09-limites-et-hors-scope.md`.
+Matériel volontairement modestes (mini-PC / tours de récup). Le lab doit tenir sur ce qu'on a, pas sur un catalogue de datacenter.
