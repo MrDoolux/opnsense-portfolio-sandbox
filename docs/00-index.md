@@ -1,18 +1,17 @@
-# Index vitrine
+# Sommaire du dossier
 
-Dix pages. Idées tirées du lab, réécrites pour un recruteur ou un client — pas pour reconstruire la maison.
+Format : une thématique ANSSI par fichier. Chaque fichier a le même squelette : enjeu, choix retenu, mise en œuvre (principe), preuves de maturité, limites, ce qui reste privé.
 
-Les fiches numérotées 01–44 restent dans la source privée. On ne les recopie pas ici.
-
-| # | Fichier | Question à laquelle ça répond |
-|---|---------|--------------------------------|
-| 01 | [01-architecture.md](01-architecture.md) | Quelle est l'intention du lab ? |
-| 02 | [02-segmentation.md](02-segmentation.md) | Pourquoi plusieurs zones ? |
-| 03 | [03-perimetre-opnsense.md](03-perimetre-opnsense.md) | Pourquoi un vrai pare-feu devant la box ? |
-| 04 | [04-acces-distant.md](04-acces-distant.md) | Comment entrer sans ouvrir le bureau à distance ? |
-| 05 | [05-exposition-sans-port.md](05-exposition-sans-port.md) | Comment un site est joignable sans port WAN ? |
-| 06 | [06-ssh-fail2ban.md](06-ssh-fail2ban.md) | Comment on administre les machines ? |
-| 07 | [07-chiffrement-sauvegardes.md](07-chiffrement-sauvegardes.md) | Que se passe-t-il si on vole le disque ? |
-| 08 | [08-visibilite-siem.md](08-visibilite-siem.md) | Comment on sait ce qui se passe ? |
-| 09 | [09-limites-et-hors-scope.md](09-limites-et-hors-scope.md) | Qu'est-ce que ce lab n'est pas ? |
-| 10 | [10-disclaimer.md](10-disclaimer.md) | Cadre légal / usage |
+| Fichier | Thématique DAT ANSSI |
+|---------|----------------------|
+| [01-contexte-et-enjeux.md](01-contexte-et-enjeux.md) | Contexte métier, sensibilité, périmètre |
+| [02-cartographie-et- cloisonnement.md](02-cartographie-et-cloisonnement.md) | Connaître le SI, cloisonnement réseau |
+| [03-filtrage-et-perimetre.md](03-filtrage-et-perimetre.md) | Filtrage des flux, interconnexion Internet |
+| [04-administration.md](04-administration.md) | Admin sécurisée, comptes à privilèges |
+| [05-acces-distant-et-nomadisme.md](05-acces-distant-et-nomadisme.md) | Accès distant, nomadisme |
+| [06-exposition-applicative.md](06-exposition-applicative.md) | Publication de services, WAF |
+| [07-chiffrement-et-continuite.md](07-chiffrement-et-continuite.md) | Chiffrement au repos, sauvegardes, PRA léger |
+| [08-supervision-et-reaction.md](08-supervision-et-reaction.md) | Journalisation, détection, réaction |
+| [09-mcs-et-inventaire.md](09-mcs-et-inventaire.md) | Maintien en condition de sécurité, cartographie |
+| [10-couverture-hygiene-anssi.md](10-couverture-hygiene-anssi.md) | Tableau de couverture des 42 mesures (honnête) |
+| [11-limites-et-non-revendication.md](11-limites-et-non-revendication.md) | Ce que ce dossier n’est pas |
