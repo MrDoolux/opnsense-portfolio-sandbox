@@ -21,6 +21,8 @@ Une personne. Du matériel de récupération. Pas un centre de supervision.
 | 7 | [Un compte chez un tiers, ou les clés chez soi](sujets/07-cloud-ou-cles-chez-soi.md) |
 | 8 | [Ce que je pose chez quelqu’un d’autre](sujets/08-ce-que-je-pose-chez-toi.md) |
 
+Chaque sujet suit la même structure : problème, choix, limite, ce qu’on ne publie pas. Textes humains, sans adresse, sans port d’administration, sans script, sans capture.
+
 ## Ce qui n’est pas dans ce dépôt
 
 Adresses, ports d’administration, captures de console, scripts, identifiants, dossier d’un client.
@@ -29,4 +31,4 @@ Le journal complet reste privé. C’est volontaire.
 
 ## Statut
 
-Dépôt privé tant que la relecture n’est pas faite. Compte de travail : MrDoolux.
+Dépôt privé. Compte de travail : MrDoolux.
